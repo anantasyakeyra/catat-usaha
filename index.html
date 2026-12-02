@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CatatUsaha | Pencatatan keuangan untuk UMKM</title><meta name="description" content="Catat pemasukan dan pengeluaran usaha dengan sederhana.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;700&family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#F4F5F7;--ink:#14213D;--muted:#55607A;--line:#D3D8E2;--card:#FFFFFF;--accent:#1B7F5C;--accent-ink:#fff;--head:'IBM Plex Serif',Georgia,serif;--body:'IBM Plex Sans',system-ui,sans-serif;--r:8px}@media (prefers-color-scheme:dark){:root{--bg:#10151F;--ink:#E6EAF2;--muted:#97A1B8;--line:#263044;--card:#171E2B;--accent:#3FB68A;--accent-ink:#0B1A14}}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--body)}
+a{color:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:400 1.4rem var(--head);text-decoration:none;font-weight:700}
+nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500}nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px}
+h1{font:700 clamp(2.1rem,6vw,3.8rem)/1.1 var(--head);margin:0 0 20px;max-width:16ch}
+.hero p{max-width:48ch;color:var(--muted);margin:0 0 28px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:13px 26px;border-radius:var(--r);text-decoration:none;font-weight:700;transition:filter .2s}.btn:hover{filter:brightness(.92)}
+.chooser{margin-top:36px;max-width:620px}.chooser h2{font-size:1.05rem;margin:0 0 12px;font-family:var(--body)}
+.opts{display:flex;gap:10px;flex-wrap:wrap}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:var(--r);font:500 .95rem var(--body);cursor:pointer}
+.opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:700}
+.out{margin-top:16px;padding:18px;background:var(--card);border-left:5px solid var(--accent);border-radius:8px}
+.out b{display:block;margin-bottom:4px}
+.calc label{display:block;margin:0 0 12px;font-weight:500}
+.calc input{display:block;width:100%;margin-top:6px;padding:11px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2.sec{font:700 1.8rem var(--head);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.item{background:var(--card);border-radius:var(--r);overflow:hidden}
+.item .pic{height:170px;background:var(--c);display:grid;place-items:end start;padding:12px;color:#fff;font-size:.8rem}
+.item .t{padding:16px}.item h3{margin:0 0 4px;font-size:1.05rem}.item p{margin:0;color:var(--muted);font-size:.92rem}
+.price{display:block;margin-top:10px;font-weight:700}
+ol.steps{padding-left:20px;max-width:56ch}ol.steps li{margin-bottom:10px}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}</style></head>
+<body><div class="wrap">
+<header><a class="logo" href="#">CatatUsaha</a><nav><a href="#koleksi">Fitur</a><a href="#pesan">Cara mulai</a><a href="#kontak">Kontak</a></nav></header>
+<main><div class="hero"><h1>Tahu untung usahamu tanpa buku tebal.</h1><p>Catat pemasukan dan pengeluaran harian, lihat laba setiap bulan, dan siapkan laporan sederhana untuk pengajuan pembiayaan.</p>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20CatatUsaha%2C%20saya%20mau%20coba%20pencatatan%20keuangan" target="_blank" rel="noopener">Coba lewat WhatsApp</a>
+<div class="chooser calc"><h2>Coba hitung laba bulananmu</h2>
+<label>Pemasukan sebulan (Rp)<input id="in" type="number" min="0" inputmode="numeric" placeholder="contoh: 5000000"></label>
+<label>Pengeluaran sebulan (Rp)<input id="ex" type="number" min="0" inputmode="numeric" placeholder="contoh: 3200000"></label>
+<div class="out" aria-live="polite"><b id="ot">Laba bulan ini</b><span id="ox">Isi kedua kolom di atas.</span></div></div></div>
+<section id="koleksi"><h2 class="sec">Fitur</h2><div class="grid"><article class="item"><div class="pic" style="--c:#1B7F5C">Tampilan fitur</div><div class="t"><h3>Catat transaksi</h3><p>Masukkan pemasukan dan pengeluaran dalam hitungan detik.</p></div></article><article class="item"><div class="pic" style="--c:#2F4A7A">Tampilan fitur</div><div class="t"><h3>Laporan laba rugi</h3><p>Ringkasan bulanan yang mudah dibaca.</p></div></article><article class="item"><div class="pic" style="--c:#6A5B8C">Tampilan fitur</div><div class="t"><h3>Arus kas</h3><p>Pantau uang masuk dan keluar tiap minggu.</p></div></article><article class="item"><div class="pic" style="--c:#8A6A2E">Tampilan fitur</div><div class="t"><h3>Unduh laporan</h3><p>Siapkan laporan sederhana untuk bank atau koperasi.</p></div></article></div></section>
+<section id="pesan"><h2 class="sec">Cara mulai</h2><ol class="steps"><li>Klik tombol WhatsApp dan ceritakan jenis usahamu.</li><li>Kami kirim templat pencatatan yang sesuai.</li><li>Catat transaksi harian, lalu cek laba rugi setiap akhir bulan.</li></ol></section></main>
+<footer id="kontak"><p>CatatUsaha &middot; Semarang, Jawa Tengah<br>WhatsApp: <a href="https://wa.me/6281234567890">0812-3456-7890</a> &middot; Instagram: <a href="https://instagram.com/catatusaha.id">@catatusaha.id</a></p>
+<p>Nama brand, harga, kontak, dan foto di halaman ini masih contoh. Ganti sebelum dipublikasikan.</p></footer></div>
+<script>(function(){var a=document.getElementById('in'),e=document.getElementById('ex'),x=document.getElementById('ox'),t=document.getElementById('ot');
+function f(n){return 'Rp '+Math.abs(n).toLocaleString('id-ID');}
+function u(){if(a.value===''||e.value===''){t.textContent='Laba bulan ini';x.textContent='Isi kedua kolom di atas.';return;}
+var l=Number(a.value)-Number(e.value),m=Number(a.value)>0?Math.round(l/Number(a.value)*100):0;
+t.textContent=(l>=0?'Laba ':'Rugi ')+f(l);x.textContent=l>=0?'Margin laba sekitar '+m+'% dari pemasukan.':'Pengeluaran lebih besar dari pemasukan bulan ini.';}
+a.addEventListener('input',u);e.addEventListener('input',u);})();</script></body></html>
